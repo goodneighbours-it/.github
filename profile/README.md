@@ -49,8 +49,8 @@ Il nostro vero punto di forza è la contaminazione di idee. Il team è composto 
 
 Siamo sempre pronti ad analizzare nuovi progetti e trasformarli in realtà digitali performanti. Se hai un'idea da sviluppare o un'infrastruttura da modernizzare, parliamone.
 
-*   📧 **Email:** [gnd3vs@gmail.com]
-*   🌐 **Website:** [https://site.goodneighbours.workers.dev]
+*   📧 **Email:** [info@goodneighbours.it]
+*   🌐 **Website:** [https:www.goodneighbours.it]
 
 ---
 <div align="center">
